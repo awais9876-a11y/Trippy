@@ -1,0 +1,21 @@
+.abt_con {
+  margin: 4rem 6rem;
+  text-align: start;
+}
+
+.abt_con h1 {
+  padding-bottom: 1rem;
+}
+.abt_con p {
+  padding-bottom: 2rem;
+}
+
+.segment {
+  padding: 2rem 2rem 2rem 2rem;
+}
+
+@media screen and (max-width: 850px) {
+  .abt_con {
+    margin: 4rem 2rem;
+  }
+}

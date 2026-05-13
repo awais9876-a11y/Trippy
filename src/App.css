@@ -1,0 +1,10 @@
+@import url("https://fonts.googleapis.com/css");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Peppins" sans-serif;
+}
+.App {
+  text-align: center;
+}
